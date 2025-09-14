@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Fun</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="home" class="page active">
+    <h1 class="title">🌟 Interactive Web Fun 🌟</h1>
+    <p class="tagline">Learn, Play & Laugh with Web Magic!</p>
+    <div class="options">
+      <button onclick="startQuiz()">❓ Quiz</button>
+      <button onclick="startCarousel()">🖼️ Image Carousel</button>
+      <button onclick="startJokes()">😂 Jokes</button>
+    </div>
+  </div>
+
+  <div id="quiz" class="page">
+    <h2>Technical Quiz</h2>
+    <div id="quiz-container"></div>
+    <button id="next-btn" onclick="nextQuestion()" disabled>Next</button>
+    <button onclick="goHome()">🏠 Return Home</button>
+  </div>
+
+  <div id="carousel" class="page">
+    <h2>Image Carousel</h2>
+    <div class="carousel-container">
+      <button class="arrow" onclick="prevImage()">⏮️</button>
+      <img id="carousel-image" src="" alt="Carousel Image">
+      <button class="arrow" onclick="nextImage()">⏭️</button>
+    </div>
+    <button onclick="goHome()">🏠 Return Home</button>
+  </div>
+
+  <div id="jokes" class="page">
+    <h2>😂 Random Jokes</h2>
+    <p id="joke-text">Click below to get a joke!</p>
+    <button onclick="fetchJoke()">Next Joke</button>
+    <button onclick="goHome()">🏠 Return Home</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

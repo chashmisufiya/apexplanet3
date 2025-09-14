@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  transition: background 2s;
+}
+
+.page {
+  display: none;
+  padding: 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-top: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #444;
+  animation: fadeIn 3s ease-in-out;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease-in-out;
+  background-color: #d9e7ff; /* pastel blue */
+  color: #222;
+}
+
+button:hover {
+  background-color: #bcd4ff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.options button:nth-child(1) { background-color: #ffd6e8; } /* pastel pink */
+.options button:nth-child(1):hover { background-color: #ffb3d6; }
+
+.options button:nth-child(2) { background-color: #d6ffd6; } /* pastel green */
+.options button:nth-child(2):hover { background-color: #b2ffb2; }
+
+.options button:nth-child(3) { background-color: #fff2cc; } /* pastel yellow */
+.options button:nth-child(3):hover { background-color: #ffe699; }
+
+.carousel-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.carousel-container img {
+  width: 400px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.arrow {
+  font-size: 1.5rem;
+  background-color: #e0ccff; /* pastel purple */
+}
+.arrow:hover {
+  background-color: #caaaff;
+}
+
+.option {
+  display: block;
+  margin: 8px auto;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #f2f2f2; /* all same pastel gray initially */
+}
+
+.option.correct {
+  background-color: #b2f2bb; /* pastel green */
+}
+.option.wrong {
+  background-color: #ffb3b3; /* pastel red */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
